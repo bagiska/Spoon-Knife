@@ -48,3 +48,6 @@ def average(a, b):
 def difference(a, b):
     """Return absolute difference"""
     return abs(a - b)
+
+def discount(price, percent):
+    return price - price * percent / 100
