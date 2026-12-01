@@ -44,3 +44,7 @@ def maximum(a, b):
 def average(a, b):
     """Return the average value"""
     return (a + b) / 2
+
+def difference(a, b):
+    """Return absolute difference"""
+    return abs(a - b)
