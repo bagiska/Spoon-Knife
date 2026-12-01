@@ -49,6 +49,7 @@ def difference(a, b):
     """Return absolute difference"""
     return abs(a - b)
 
+
 def discount(price: float, percent: float) -> float:
     """Calculate the price after applying a discount."""
 
