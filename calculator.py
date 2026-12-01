@@ -29,3 +29,22 @@ def modulo(a, b):
         return "Делить на ноль нельзя!"
     return a % b
 
+def minimum(a, b):
+    """Return the minimum value"""
+    if a < b:
+        return a
+    return b
+
+def maximum(a, b):
+    """Return the maximum value"""
+    if a > b:
+        return a
+    return b
+
+def average(a, b):
+    """Return the average value"""
+    return (a + b) / 2
+
+def difference(a, b):
+    """Return absolute difference"""
+    return abs(a - b)
