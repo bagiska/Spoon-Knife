@@ -18,3 +18,8 @@ def divide(a, b):
     if b == 0:
         return "Делить на ноль нельзя!"
     return a / b
+
+def power(a, b):
+    """Raise a to the power of b."""
+    return a ** b
+
