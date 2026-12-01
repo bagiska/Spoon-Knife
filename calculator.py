@@ -23,3 +23,9 @@ def power(a, b):
     """Raise a to the power of b."""
     return a ** b
 
+def modulo(a, b):
+    """Return the remainder of division."""
+    if b == 0:
+        return "Делить на ноль нельзя!"
+    return a % b
+
