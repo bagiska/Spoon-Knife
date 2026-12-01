@@ -49,5 +49,14 @@ def difference(a, b):
     """Return absolute difference"""
     return abs(a - b)
 
-def discount(price, percent):
+def discount(price: float, percent: float) -> float:
+    """Calculate the price after applying a discount."""
+
+    if price < 0:
+        raise ValueError("Price cannot be negative")
+
+    if not 0 <= percent <= 100:
+        raise ValueError("Discount must be between 0 and 100")
+
     return price - price * percent / 100
+
