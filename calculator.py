@@ -67,3 +67,6 @@ def discount(price: float, percent: float) -> float:
 
     return price - price * percent / 100
 
+
+def calculate_progress(completed,total):
+    return total / completed * 100
