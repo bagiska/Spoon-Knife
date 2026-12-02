@@ -68,5 +68,16 @@ def discount(price: float, percent: float) -> float:
     return price - price * percent / 100
 
 
-def calculate_progress(completed,total):
-    return total / completed * 100
+def calculate_progress(completed: int, total: int) -> float:
+    """Calculate the percentage of task completion"""
+
+    if total <= 0:
+        raise ValueError("The total number of tasks must be greater than zero")
+
+    if completed < 0:
+        raise ValueError("The number of completed tasks cannot be negative")
+
+    if completed > total:
+        raise ValueError("The number of completed tasks cannot exceed the total number")
+
+    return completed / total * 100
