@@ -81,3 +81,4 @@ def calculate_progress(completed: int, total: int) -> float:
         raise ValueError("The number of completed tasks cannot exceed the total number")
 
     return completed / total * 100
+
